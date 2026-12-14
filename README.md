@@ -1,46 +1,32 @@
-# House-price-ml
-House Price Prediction using Machine Learning
+# House Price Prediction (California Housing)
 
-# Project Overview
-This project predicts house prices using the California Housing dataset.  
-The goal is to compare Linear Regression and Random Forest models and improve performance using hyperparameter tuning.
+Machine learning project that predicts house prices on the California Housing dataset. It compares a Linear Regression baseline with a Random Forest, then improves the Random Forest with hyperparameter tuning (RandomizedSearchCV).
 
+## Tech stack
 
+Python, NumPy, Pandas, Scikit-learn, Matplotlib, Joblib
 
-#Technologies Used
-- Python
-- NumPy
-- Pandas
-- Scikit-learn
-- Matplotlib
-- Joblib
+## Models
 
+Linear Regression (baseline), Random Forest Regressor, Tuned Random Forest (RandomizedSearchCV)
 
+## Evaluation metrics
 
-#Models Used
-1. Linear Regression (Baseline Model)
-2. Random Forest Regressor
-3. Tuned Random Forest (RandomizedSearchCV)
+MAE (Mean Absolute Error), RMSE (Root Mean Squared Error), R2 score
 
+## Results
 
+| Model | R2 score |
+|---|---|
+| Linear Regression | ~0.57 |
+| Random Forest | 0.8066 |
 
-#Evaluation Metrics
-- MAE (Mean Absolute Error)
-- RMSE (Root Mean Squared Error)
-- R2 Score
+## Visualizations
 
+Actual vs predicted scatter plot and a feature importance plot (top 10 features).
 
+## How to run
 
-# Results
-Model  R2 Score 
-Linear Regression | ~0.57 
-Random Forest | 0.8066
+Install the dependencies with: pip install numpy pandas scikit-learn matplotlib joblib
 
-
-
-# Visualizations
-- Actual vs Predicted Scatter Plot
-- Feature Importance Plot (Top 10 Features)
-
-
-
+Then run: python main.py
